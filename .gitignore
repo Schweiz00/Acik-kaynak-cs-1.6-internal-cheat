@@ -1,0 +1,29 @@
+# Derleme
+/build*/
+/out/
+CMakeUserPresets.json
+*.dll
+*.exe
+*.lib
+*.obj
+*.pdb
+*.exp
+*.ilk
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# IDA
+*.asm
+*.i64
+*.id[0-2]
+*.idb
+*.nam
+*.til
+
+# Günlükler
+*.log

@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "win32",
+      "displayName": "Windows x86 (MSVC)",
+      "architecture": "Win32",
+      "binaryDir": "${sourceDir}/build"
+    }
+  ],
+  "buildPresets": [
+    { "name": "release", "configurePreset": "win32", "configuration": "Release" },
+    { "name": "debug", "configurePreset": "win32", "configuration": "Debug" }
+  ]
+}

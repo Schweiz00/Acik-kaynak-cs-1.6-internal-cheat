@@ -1,0 +1,32 @@
+Telif Hakkı (c) 2026 Schweiz00. Tüm hakları saklıdır.
+
+Bu depodaki kaynak kod, belgeler ve bunlardan derlenen dosyalar ("Yazılım")
+Schweiz00'a aittir. Yazılım yalnızca incelenmesi için yayımlanmıştır.
+
+Hak sahibinin önceden verilmiş yazılı izni olmadan:
+
+  1. Yazılım ya da bir bölümü kopyalanamaz, değiştirilemez, başka projelerde
+     kullanılamaz.
+  2. Kaynak ya da derlenmiş haliyle dağıtılamaz, yeniden yayımlanamaz.
+  3. Satılamaz, kiralanamaz, ticari amaçla kullanılamaz.
+  4. Telif ve lisans bildirimleri kaldırılamaz, Yazılım başkasınınmış gibi
+     gösterilemez.
+
+GitHub Hizmet Koşulları'nın GitHub üzerinde görüntüleme ve çatallama (fork)
+için tanıdığı haklar saklıdır. Bunun dışında hiçbir hak ya da lisans verilmez.
+
+third_party/ klasöründeki yazılımlar bu lisansın kapsamında değildir; her biri
+kendi klasöründeki lisansa tabidir.
+
+YAZILIM "OLDUĞU GİBİ" SUNULUR, AÇIK YA DA ZIMNİ HİÇBİR GARANTİ VERİLMEZ. HAK
+SAHİBİ, YAZILIMIN KULLANILMASINDAN DOĞAN HİÇBİR ZARARDAN SORUMLU TUTULAMAZ.
+
+-------------------------------------------------------------------------------
+
+Copyright (c) 2026 Schweiz00. All rights reserved.
+
+This source code is published for viewing only. No permission is granted to
+use, copy, modify, distribute or sell it, in whole or in part, without prior
+written permission from the copyright holder, except for the rights granted to
+GitHub users by the GitHub Terms of Service. Software under third_party/ is
+covered by its own licenses. Provided "as is", without warranty of any kind.
