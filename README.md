@@ -2,9 +2,6 @@
 
 Counter-Strike 1.6 (GoldSrc) için C++17 ile yazılmış, oyun içi menülü bir internal DLL. GoldSrc motorunun iç yapısını, kanca tekniklerini ve sunucu/istemci farklarını öğrenmek için geliştirildi.
 
-> [!WARNING]
-> Eğitim amaçlıdır; kendi sunucunuzda botlarla kullanın. VAC korumalı sunucularda kullanmak hesabınızın yasaklanmasına yol açabilir.
-
 ## Özellikler
 
 | Bölüm | İçerik |
